@@ -6,7 +6,7 @@ This repository contains my solution for the "Semantic Search on Movie Plots" as
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/shivanix34/semantic-search-engine-for-movie-plots.git](https://github.com/shivanix34/semantic-search-engine-for-movie-plots.git)
+    git clone https://github.com/shivanix34/semantic-search-engine-for-movie-plots.git
     cd semantic-search-engine-for-movie-plots
     ```
 
